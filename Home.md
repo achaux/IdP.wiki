@@ -1,0 +1,3 @@
+This wiki will track the installation process for a new Identity Provider (IdP) using Shibboleth.  InCommon is the common trust framework for accessing online resources.  InCommon stores Identity Assurance Profiles in a repository that is shared between the Service Provider (SP) and the Identity Provider (IdP).  The IdP is responsible for authentication, the SP is responsible for authorization to access protected resources based on assertions about the user provided by the IdP.
+
+Shibboleth is the SAML 2 compliant federating software.  It handles the authentication process and redirection of users.
